@@ -1,13 +1,20 @@
+<p><img src="assets/letxbe-logo.png" alt="letxbe.ai" width="220"></p>
+
 # Letxbe Research
 
-Public research outputs of the [Letxbe](https://www.letxbe.ai) research group:
-papers, datasets, models and the code needed to reproduce published results.
-Our work is on **Document AI**: reading, question answering and information
-extraction on visually rich documents (forms, invoices, multi-page files),
-with a focus on answers that can be checked against the page.
+[Letxbe](https://www.letxbe.ai/en) is the enterprise-agent platform that
+automates and secures regulatory transactions. Letxbe invests in R&D to build
+sovereign, frugal AI models specialised for regulated transactions, developed
+in-house rather than wrapped around existing APIs.
 
-This repository is a read-only showcase. We do not accept issues or pull
-requests here; see [Contact](#contact) for questions or collaboration.
+This repository holds the public part of that research, in **document AI**:
+models that read visually rich documents (forms, invoices, multi-page files),
+answer questions about them and show where on the page each answer comes from,
+so every result stays traceable. It gathers our papers, datasets, models and
+the code needed to reproduce published results.
+
+This repository is read-only. We do not accept issues or pull requests here;
+see [Contact](#contact) for questions or collaboration.
 
 ## Projects
 
@@ -77,18 +84,22 @@ Simone Giovannini, Fabio Coppini, Andrea Gemelli, Simone Marinai. 2025.
 }
 ```
 
-## Collaborations
+## Collaborations and support
 
-Our research is done with the [University of Florence](https://www.unifi.it)
- (DINFO, Department of Information Engineering).
+Our papers are written with the [University of Florence](https://www.unifi.it)
+(DINFO, Department of Information Engineering).
+
+Letxbe is DeepTech-labelled by Bpifrance and supported by Bpifrance for innovation.
 
 ### ELLIOT (Horizon Europe)
 
-Letxbe is a partner of [ELLIOT](https://elliot-ai.eu/), *European Large Open
-Multi-Modal Foundation Models for Robust Generalization on Arbitrary Data Streams*,
-a four-year Horizon Europe project building open, trustworthy multimodal
-foundation models. Our contribution is on document understanding: we bring
-BoundingDocs as a benchmark to the project's open evaluation platform,
+Letxbe is a [member of the ELLIOT consortium](https://elliot-ai.eu/consortium/letxbe).
+[ELLIOT](https://elliot-ai.eu/), *European Large Open Multi-Modal Foundation Models
+for Robust Generalization on Arbitrary Data Streams*, is a four-year Horizon Europe
+project building open, trustworthy multimodal foundation models. Letxbe is the
+industry partner of its document understanding use case: it adapts ELLIOT's models
+to real-world document workflows and brings BoundingDocs as a benchmark to the
+project's open evaluation platform,
 [elliot-cli](https://github.com/elliot-project/elliot-cli).
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="Flag of the European Union" height="40">
@@ -100,8 +111,10 @@ the granting authority can be held responsible for them.*
 
 ## Contact
 
-- Email: research [at] letxbe [dot] ai
-- Website: [www.letxbe.ai](https://www.letxbe.ai)
+- Email: team [at] letxbe [dot] ai
+- Website: [www.letxbe.ai](https://www.letxbe.ai/en) · [research page](https://www.letxbe.ai/en/research)
+- LinkedIn: [Letxbe](https://www.linkedin.com/company/letxbe)
+- Letxbe, Paris, France
 
 ## License
 

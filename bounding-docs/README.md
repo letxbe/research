@@ -21,7 +21,7 @@ BoundingDocs is a unified dataset for Document Question Answering (QA) that incl
 
 The dataset has been curated during an internship of Simone Giovannini ([University of Florence](https://www.unifi.it/it)) at the company [Letxbe](https://letxbe.ai/).
 <div align="center">
-<img src="https://cdn.prod.website-files.com/655f447668b4ad1dd3d4b3d9/664cc272c3e176608bc14a4c_LOGO%20v0%20-%20LetXBebicolore.svg" alt="letxbe ai logo" width="200">
+<img src="../assets/letxbe-logo.png" alt="letxbe.ai" width="200">
 <img src="https://www.dinfo.unifi.it/upload/notizie/Logo_Dinfo_web%20(1).png" alt="Logo Unifi" width="200">
 </div>
 

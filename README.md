@@ -20,7 +20,7 @@ see [Contact](#contact) for questions or collaboration.
 
 | Project | What it is | Resources | License |
 | --- | --- | --- | --- |
-| [`bounding-docs`](bounding-docs/) | BoundingDocs, a unified Document QA dataset where every answer is located on the page with a bounding box | [Dataset](https://huggingface.co/datasets/letxbe/BoundingDocs) · [Paper](https://arxiv.org/abs/2501.03403) | CC BY 4.0 |
+| [`bounding-docs`](bounding-docs/) | BoundingDocs, a unified Document QA dataset where every answer is located on the page with a bounding box | [Dataset](https://huggingface.co/datasets/letxbe/BoundingDocs) · [Paper (IJDAR)](https://doi.org/10.1007/s10032-025-00563-5) | CC BY 4.0 |
 | [`doc-explainer`](doc-explainer/) | DocExplainer, a document QA pipeline that answers a question and shows the supporting evidence as a bounding box | [Model](https://huggingface.co/letxbe/DocExplainer) · [Paper](https://arxiv.org/abs/2509.10129) | Apache 2.0 |
 
 Models fine-tuned on BoundingDocs are also on Hugging Face:
@@ -52,6 +52,26 @@ across the seven languages of XFUND.
 }
 ```
 
+### BoundingDocs: a Unified Dataset for Document Question Answering with Spatial Annotations
+Simone Giovannini, Fabio Coppini, Andrea Gemelli, Simone Marinai.
+*International Journal on Document Analysis and Recognition (IJDAR)*, 29(2), 447–462, 2026
+(published online December 2025, open access).
+[DOI: 10.1007/s10032-025-00563-5](https://doi.org/10.1007/s10032-025-00563-5) · preprint: [arXiv:2501.03403](https://arxiv.org/abs/2501.03403) · data: [`bounding-docs`](bounding-docs/)
+
+```bibtex
+@article{giovannini2026boundingdocs,
+  title   = {BoundingDocs: a Unified Dataset for Document Question Answering with Spatial Annotations},
+  author  = {Giovannini, Simone and Coppini, Fabio and Gemelli, Andrea and Marinai, Simone},
+  journal = {International Journal on Document Analysis and Recognition (IJDAR)},
+  volume  = {29},
+  number  = {2},
+  pages   = {447--462},
+  year    = {2026},
+  doi     = {10.1007/s10032-025-00563-5},
+  url     = {https://doi.org/10.1007/s10032-025-00563-5}
+}
+```
+
 ### Towards Reliable and Interpretable Document Question Answering via VLMs
 Alessio Chen, Simone Giovannini, Andrea Gemelli, Fabio Coppini, Simone Marinai. 2025.
 [arXiv:2509.10129](https://arxiv.org/abs/2509.10129) · code: [`doc-explainer`](doc-explainer/)
@@ -65,22 +85,6 @@ Alessio Chen, Simone Giovannini, Andrea Gemelli, Fabio Coppini, Simone Marinai. 
   archivePrefix = {arXiv},
   primaryClass  = {cs.CL},
   url           = {https://arxiv.org/abs/2509.10129}
-}
-```
-
-### BoundingDocs: a Unified Dataset for Document Question Answering with Spatial Annotations
-Simone Giovannini, Fabio Coppini, Andrea Gemelli, Simone Marinai. 2025.
-[arXiv:2501.03403](https://arxiv.org/abs/2501.03403) · data: [`bounding-docs`](bounding-docs/)
-
-```bibtex
-@misc{giovannini2025boundingdocsunifieddatasetdocument,
-  title         = {BoundingDocs: a Unified Dataset for Document Question Answering with Spatial Annotations},
-  author        = {Simone Giovannini and Fabio Coppini and Andrea Gemelli and Simone Marinai},
-  year          = {2025},
-  eprint        = {2501.03403},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CL},
-  url           = {https://arxiv.org/abs/2501.03403}
 }
 ```
 

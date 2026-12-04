@@ -5,6 +5,7 @@
 🔍 The largest spatially-annotated dataset for Document Question Answering
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![IJDAR](https://img.shields.io/badge/IJDAR-10.1007%2Fs10032--025--00563--5-blue.svg)](https://doi.org/10.1007/s10032-025-00563-5)
 [![arXiv](https://img.shields.io/badge/arXiv-2501.03403-b31b1b.svg)](https://arxiv.org/abs/2501.03403)
 [![HuggingFace](https://img.shields.io/badge/🤗%20Hugging%20Face-Datasets-yellow)](https://huggingface.co/datasets/letxbe/BoundingDocs)
 
@@ -17,11 +18,11 @@ BoundingDocs is a unified dataset for Document Question Answering (QA) that incl
 - **Curated by:** Simone Giovannini, Fabio Coppini, Andrea Gemelli, Simone Marinai
 - **Language(s):** Primarily English, with multilingual support including Italian, Spanish, French, German, Portuguese, Chinese, and Japanese.
 - **License:** CC-BY-4.0
-- **Paper:** "BoundingDocs: a Unified Dataset for Document Question Answering with Spatial Annotations" by Giovannini et al.
+- **Paper:** "BoundingDocs: a Unified Dataset for Document Question Answering with Spatial Annotations" by Giovannini et al., *International Journal on Document Analysis and Recognition (IJDAR)*, 29(2), 447–462, 2026. [DOI: 10.1007/s10032-025-00563-5](https://doi.org/10.1007/s10032-025-00563-5)
 
 The dataset has been curated during an internship of Simone Giovannini ([University of Florence](https://www.unifi.it/it)) at the company [Letxbe](https://letxbe.ai/).
 <div align="center">
-<img src="https://cdn.prod.website-files.com/655f447668b4ad1dd3d4b3d9/664cc272c3e176608bc14a4c_LOGO%20v0%20-%20LetXBebicolore.svg" alt="letxbe ai logo" width="200">
+<img src="../assets/letxbe-logo.png" alt="letxbe.ai" width="200">
 <img src="https://www.dinfo.unifi.it/upload/notizie/Logo_Dinfo_web%20(1).png" alt="Logo Unifi" width="200">
 </div>
 
@@ -178,13 +179,15 @@ Recommendations:
 If you use `BoundingDocs`, please cite:
 
 ```bibtex
-@misc{giovannini2025boundingdocsunifieddatasetdocument,
-      title={BoundingDocs: a Unified Dataset for Document Question Answering with Spatial Annotations}, 
-      author={Simone Giovannini and Fabio Coppini and Andrea Gemelli and Simone Marinai},
-      year={2025},
-      eprint={2501.03403},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2501.03403}, 
+@article{giovannini2026boundingdocs,
+  title   = {BoundingDocs: a Unified Dataset for Document Question Answering with Spatial Annotations},
+  author  = {Giovannini, Simone and Coppini, Fabio and Gemelli, Andrea and Marinai, Simone},
+  journal = {International Journal on Document Analysis and Recognition (IJDAR)},
+  volume  = {29},
+  number  = {2},
+  pages   = {447--462},
+  year    = {2026},
+  doi     = {10.1007/s10032-025-00563-5},
+  url     = {https://doi.org/10.1007/s10032-025-00563-5}
 }
 ```
